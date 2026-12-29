@@ -24,7 +24,7 @@ repositories {
 val testContainersVersion = "2.0.5"
 val logstashLogbackEncoderVersion = "9.0"
 val kotestVersion = "6.3.0"
-val tokenSupportVersion = "6.0.12"
+val tokenSupportVersion = "7.1.10"
 
 dependencies {
     implementation(platform("org.jetbrains.kotlin:kotlin-bom"))
